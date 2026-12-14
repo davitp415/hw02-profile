@@ -6,6 +6,7 @@ const isLearningProgramming = true;
 let hobby = "Football";
 let secondHobby = "Guitar";
 
+hobby = "Basketball";
 
 const profile = `My name is ${name}. I am ${age} years old. My hobbies are ${hobby} and ${secondHobby}. I am learning programming: ${isLearningProgramming}.`;
 
