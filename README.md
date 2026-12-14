@@ -5,7 +5,7 @@ My personal JavaScript profile.
 ## About me
 - Name: David
 - Age: 27
-- Hobbies: Football and Guitar
+- Hobbies: Basketball and Guitar
 
 ## Technologies
 - JavaScript
